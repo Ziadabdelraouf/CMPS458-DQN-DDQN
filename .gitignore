@@ -1,0 +1,46 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Weights & Biases local run files
+wandb/
+
+# Temporary & sweep checkpoints
+# Uncomment the line below to ignore all checkpoints instead of just sweeps/smoke tests
+# checkpoints/
+checkpoints/sweeps/
+checkpoints/_smoke_*
+results/_smoke_*
+videos/_smoke_*
+videos/
+
+# Environment variables & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
