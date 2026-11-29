@@ -132,8 +132,8 @@ def train(cfg: TrainConfig) -> dict[str, Any]:
 
     env = gym.make(cfg.env)
     env.action_space.seed(cfg.seed)
-    n_observations = int(env.observation_space.shape[0])
-    n_actions = int(env.action_space.n)
+    n_observations = int(env.observation_space.shape[0]) # type: ignore
+    n_actions = int(env.action_space.n) # type: ignore
 
     agent = DQNAgent(
         n_observations=n_observations,
@@ -162,7 +162,7 @@ def train(cfg: TrainConfig) -> dict[str, Any]:
             "resolved_episodes": num_episodes,
             "checkpoint_path": str(checkpoint_path),
         },
-        mode=cfg.wandb_mode,
+        mode=cfg.wandb_mode, # type: ignore
     )
 
     recent_rewards: deque[float] = deque(maxlen=max(1, cfg.best_window))
